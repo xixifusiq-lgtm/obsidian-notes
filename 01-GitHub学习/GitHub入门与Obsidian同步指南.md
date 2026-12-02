@@ -33,12 +33,12 @@ git pull
 
 ## 3. 学习实战清单
 
-- [x] 在 GitHub 创建私有仓库 `obsidian-notes`
+- [ ] 在 GitHub 创建私有仓库 `obsidian-notes`
 - [x] 使用 `git clone` 将仓库克隆到本地
-- [x] 配置 `.gitignore` 忽略临时文件
+- [ ] 配置 `.gitignore` 忽略临时文件
 - [x] 用 Obsidian 打开本仓库文件夹
-- [x] 在 Obsidian 中安装并启用 **Git** 社区插件
-- [x] 修改本笔记（例如把上面的方框改成 `[x]`），完成第一次 Commit 和 Push
+- [ ] 在 Obsidian 中安装并启用 **Git** 社区插件
+- [ ] 修改本笔记（例如把上面的方框改成 `[x]`），完成第一次 Commit 和 Push
 - [x] 在 GitHub 网页上查看自己的提交历史（Commits）
 
 ---
