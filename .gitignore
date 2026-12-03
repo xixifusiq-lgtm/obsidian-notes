@@ -2,3 +2,7 @@
 .trash/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+# macOS 系统文件
+
+# Obsidian 容易引发同步冲突的本地状态文件
+.obsidian/cache
