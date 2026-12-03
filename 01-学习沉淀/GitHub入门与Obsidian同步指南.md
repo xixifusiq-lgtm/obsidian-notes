@@ -33,7 +33,7 @@ git pull
 
 ## 3. 学习实战清单
 
-- [ ] 在 GitHub 创建私有仓库 `obsidian-notes`
+- [x] 在 GitHub 创建私有仓库 `obsidian-notes`
 - [x] 使用 `git clone` 将仓库克隆到本地
 - [ ] 配置 `.gitignore` 忽略临时文件
 - [x] 用 Obsidian 打开本仓库文件夹
