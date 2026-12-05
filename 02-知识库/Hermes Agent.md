@@ -10,11 +10,10 @@ tags: [AI工具, Hermes, 系统架构, 已完成]
 - `hermes --tui` / `hermes chat --tui`：启动终端交互界面
 - `hermes chat -q "问题"`：单次提问
 - `hermes dashboard`：打开本地网页控制台（端口 `9119`）
-- `hermes skills list`：查看已安装技能（含 `obsidian`、`apple-notes`、`p5js`、`arxiv` 等）
+- `hermes skills list`：查看并校验已安装技能（当前已启用自建 `creator-content-studio` 等）
 - `hermes model`：交互式配置模型/自定义中转端点（写入 `~/.hermes/config.yaml` 与 `~/.hermes/.env`）
 
-### 当前本机接入配置
-- 原默认 Provider：DeepSeek（`deepseek-v4-pro`）
+### 本机接入与兼容方案
 - 第三方中转兼容：支持通过 [[米醋 API 中转站与 CC Switch 实战手册]]（CC Switch 共存模式或手写 `config.yaml`）接入 `api-slb.micuapi.ai/v1`
 
 ---
@@ -78,10 +77,9 @@ Hermes 把大模型当成一颗处理器，围绕它构建了「多端入口 →
   ```
 
 ## 相关笔记与产物
-- [[2026-12-03]] ｜ [[2026-12-05]]
+- [[2026-12-05]]
 - [[提示词工程与现代模型能力边界]]
 - [[Agent Skill 工程化与迭代指南]]
 - [[米醋 API 中转站与 CC Switch 实战手册]]
 - [[自媒体爆款创作Prompt与Skill手册（卡兹克×秋芝）]]
-- [[Obsidian 极简工作流]]
 - 工作区演示汇报 HTML：`/Users/zpp/Downloads/飞哥算卦/12.5task/03_Hermes技术手册研读与Prompt_Skill汇报.html`（10 页交互幻灯片 + L1 实时检测沙盘）
