@@ -83,7 +83,5 @@ creator-content-workflow/
 ---
 
 ## 相关笔记
-- [[2026-12-05]]
 - [[提示词工程与现代模型能力边界]]
 - [[Hermes Agent]]
-- [[自媒体爆款创作Prompt与Skill手册（卡兹克×秋芝）]]

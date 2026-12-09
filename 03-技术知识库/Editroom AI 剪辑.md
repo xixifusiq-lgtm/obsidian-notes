@@ -14,5 +14,4 @@ tags: [视频剪辑, MCP, 学习中]
 5. 进阶功能：自动字幕（`set_captions`）、电影感调色（`list_looks` / `set_grade`）、变速（`set_speed`）
 
 ## 相关笔记
-- [[2026-12-03]]
 - [[Obsidian 极简工作流]]

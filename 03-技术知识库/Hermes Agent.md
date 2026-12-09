@@ -77,9 +77,7 @@ Hermes 把大模型当成一颗处理器，围绕它构建了「多端入口 →
   ```
 
 ## 相关笔记与产物
-- [[2026-12-05]]
 - [[提示词工程与现代模型能力边界]]
 - [[Agent Skill 工程化与迭代指南]]
 - [[米醋 API 中转站与 CC Switch 实战手册]]
-- [[自媒体爆款创作Prompt与Skill手册（卡兹克×秋芝）]]
 - 工作区演示汇报 HTML：`/Users/zpp/Downloads/飞哥算卦/12.5task/03_Hermes技术手册研读与Prompt_Skill汇报.html`（10 页交互幻灯片 + L1 实时检测沙盘）
